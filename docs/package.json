@@ -5,7 +5,9 @@
   "scripts": {
     "dev": "next dev",
     "build": "next build",
-    "start": "next start"
+    "start": "next start",
+    "predev": "node scripts/patch-nextra-layout.mjs",
+    "prebuild": "node scripts/patch-nextra-layout.mjs"
   },
   "repository": {
     "type": "git",
@@ -18,18 +20,24 @@
   },
   "homepage": "https://github.com/shuding/nextra-docs-template#readme",
   "dependencies": {
-    "next": "^13.0.6",
-    "nextra": "latest",
-    "nextra-theme-docs": "latest",
-    "react": "^18.2.0",
-    "react-dom": "^18.2.0",
-    "rebloom": "^0.0.15"
+    "next": "^16.5.0",
+    "nextra": "^4.6.1",
+    "nextra-theme-docs": "^4.6.1",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "rebloom": "^0.0.20"
   },
   "devDependencies": {
-    "@types/node": "18.11.10",
-    "autoprefixer": "^10.4.19",
-    "postcss": "^8.4.38",
-    "tailwindcss": "^3.4.3",
-    "typescript": "^4.9.3"
+    "@tailwindcss/postcss": "^4.3.5",
+    "@types/node": "26.6.11",
+    "@types/react": "^19.3.3",
+    "@types/react-dom": "^19.3.0",
+    "postcss": "^8.5.34",
+    "tailwindcss": "^4.3.5",
+    "typescript": "^6.0.3"
+  },
+  "overrides": {
+    "katex": "^0.18.11",
+    "minimatch": "^11.0.10"
   }
 }

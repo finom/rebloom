@@ -1,4 +1,5 @@
-import { init } from "next/dist/compiled/webpack/webpack";
+'use client'
+
 import { getListen, getUse } from "rebloom"
 
 abstract class HelloExample {
